@@ -1,5 +1,12 @@
 public class Lab05 {
     public static void main(String[] args) {
+        /**
+         * Runs a demonstration testing character attributes, accessory equipping/unequipping,
+         * skills, and combat interactions.
+         * effects: prints the test outputs and combat logs to standard output
+         *
+         * @param args command-line arguments (not used)
+         */
         Bryson bryson = new BrysonCharacter("Bryson");
         Sheep sheep = new SheepCharacter("Sheep");
         Chameleon chameleon = new ChameleonCharacter("Chameleon");
